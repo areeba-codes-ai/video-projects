@@ -1,0 +1,111 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+display: flex;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+background: #111;
+}
+.wrapper{
+    height: 600px;   
+    width: 450px;
+    position: relative;
+}
+
+
+.wrapper img{
+    position: absolute;
+    top: 20px;      
+    left: 0;
+    width: 100%;
+    height: auto;  
+}  
+
+.wrapper label{
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.wrapper label span{
+color: #fff;
+font-size: 20px;
+text-transform: uppercase;
+display: block;
+border: 2px solid #fff;
+width: 180px;
+height: 50px;
+text-align: center;
+line-height: 48px;
+border-radius: 5px;
+cursor: pointer;
+
+}
+.wrapper label span:before{
+content: "Turn off";
+}
+
+.wrapper label span:hover{
+background: #fff;
+color: #111;
+}
+
+.wrapper img#bulb-on{
+opacity: 0;
+height: 350px;
+width: 350px;
+margin-top: 1px;
+margin-left: 45px;
+animation: glow 3s linear infinite;
+}
+
+@keyframes glow {
+0%{
+opacity: 1;
+}
+
+5%{
+opacity: 1;
+}
+
+70%{
+opacity: 1;
+}
+74%{
+opacity: 0;
+}
+
+80%{
+opacity: 1;
+}
+
+84%{
+opacity: 0;
+}
+
+90%{
+opacity: 1;
+}
+
+100%{
+opacity: 1;
+}
+}
+#btn:checked ~ img#bulb-on {
+    opacity: 1;
+    animation: none;
+}
+#btn:checked~ label span:before{
+content: "Turn On";
+}
+
+.wrapper input{
+    display: none;
+}
